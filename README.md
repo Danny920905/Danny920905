@@ -15,8 +15,3 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-我是張鈞煜
-My name is ChunYu Chang
-財管大三
-Department of Finance
-謝謝老師辛苦的教導
